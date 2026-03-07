@@ -8,7 +8,7 @@
 
 <h3 align="center">
 👋 Hi, I'm Ankush Sharma, a Computer Science and Engineering student at the Indian Institute of Information Technology (IIIT) Kottayam.  
-I am passionate about full-stack development, especially using the MERN stack, and I have a strong interest in Data Structures and Algorithms (DSA).  
+I am passionate about full-stack development and I have a strong interest in Data Structures and Algorithms (DSA).  
 
 💡 I enjoy solving complex problems, building projects from scratch, and constantly learning new technologies.  
 🚀 I aim to create impactful, real-world applications and contribute to innovative solutions in the tech industry.  
